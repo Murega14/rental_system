@@ -97,7 +97,7 @@ const RentalLandingPage = () => {
               <span className="text-xl font-bold text-black">R</span>
             </div>
             <span className="text-2xl font-bold bg-gradient-to-r from-[#CFFFE2] to-[#A2D5C6] bg-clip-text text-transparent">
-              RentHub
+              RentKeja
             </span>
           </div>
           <div className="hidden md:flex space-x-8">
@@ -225,7 +225,7 @@ const RentalLandingPage = () => {
             <div className="w-8 h-8 bg-gradient-to-r from-[#CFFFE2] to-[#A2D5C6] rounded-lg flex items-center justify-center">
               <span className="text-lg font-bold text-black">R</span>
             </div>
-            <span className="text-xl font-bold text-black">RentHub</span>
+            <span className="text-xl font-bold text-black">RentKeja</span>
           </div>
           <p className="text-[#4a4a4a] mb-6">Revolutionizing rental management, one property at a time.</p>
           <div className="flex justify-center space-x-6 text-sm text-[#4a4a4a]">
@@ -233,7 +233,7 @@ const RentalLandingPage = () => {
             <a href="#" className="hover:text-[#A2D5C6] transition-colors">Terms of Service</a>
             <a href="#" className="hover:text-[#A2D5C6] transition-colors">Support</a>
           </div>
-          <p className="text-[#4a4a4a] text-sm mt-6">&copy; 2025 RentHub. All rights reserved.</p>
+          <p className="text-[#4a4a4a] text-sm mt-6">&copy; 2025 RentKeja. All rights reserved.</p>
         </div>
       </footer>
     </div>
